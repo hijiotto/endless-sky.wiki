@@ -17,8 +17,8 @@ Missions II and V meant to be losses/writeoffs
 All should be shambolic
 
 
-I. supposedly selling pirated proprietary software keys that in reality just contains rebadged freeware.  
-	A. deep tech wanted by syndicate --> take Iain to Deep to "meet a guy" for real thing at significant (stolen) discount
+I.   
+	A. deep tech (pirated/stolen proprietary software keys) wanted by syndicate --> take Iain to Deep to "meet a guy" for real thing at significant (stolen) discount
 	B. guy doesn't show up --> go to freedom to get a fake
 		1. you have to option to leave iain here.  you only get paid if you go through witht the fakes though
 		2. Iain is squatting with his head in his hands "the interest on this loan is killer—literally. i have no choice but to show up with the goods."
@@ -38,11 +38,11 @@ II.
 	B. you travel with Iain to skymoot to pick the dragons, as well as a rare lizard up.  then proceed to Silver to pick up some rare sand wyrms.
 		1. you recall that the number of times dragons have been successfully transported offworld can be counted on one hand that's already had a finger or two bitten off.
 		2. "juveniles!  kids!  they're only baby dragons.  it'll hardly be a problem!"
-	C. by the time you reach Silver, hell has broken out and your landing is haphazard
+	C. by the time you are one system away from Silver, hell has broken out and your landing is haphazard
 		1. your ship is being piloted like you don't have enough crew
 		2. the dragons have gotten loose and are fighting your crew members
 			a. shitshow
-		3. the dragons escape when you are in the atmosphere near the spaceport
+		3. when you do make it to Silver, the dragons escape when you are in the atmosphere near the spaceport
 	D. Iain talks the spaceport authorities down from giving you a huge fine and jailtime.  Instead you have to pay a "mere" 100,000 credits.  you also have to pay about 14,000 credits to replace broken furniture, pay for medical treatment for your crew, and a lot of air freshener to cover up the pervading smell of smoke.
 		1. event that changes Silver's description to reflect that due to an animal trafficking incident there is now a small dragon population.  all attempts to collect them have been unsuccessful.
 	E. you take Iain back to BB where he'll "figure out" what to do with the animals (in the future Iain (even when he goes on the run) will have a rare lizard/reptile).  he asks if you want to keep one.  if yes, set "has:lizardFriend".
