@@ -32,8 +32,8 @@ I. supposedly selling pirated proprietary software keys that in reality just con
 		a. dialog "What do you take me for, that you treat somebody like me with such contempt?!? Return the money or be blown out of the sky!"
 	F. Actually pretty lucrative.  if you suggested the pirate fleet Iain pays you extra "never let it be said i shafted anybody."  well, you think, except for the odd Syndicate company.
 
-II. transport exotic animals to pirate warlord who wants several dragons (and a few other creatures) from skymoot
-	A.  iain contacts you about a deal.  you ask if it's going to be shambolic like last time.  he responds "don't worry my friend, this is eeeeassssy money"
+II. 
+	A.  iain contacts you about a deal.  you ask if it's going to be shambolic like last time.  he responds "don't worry my friend, this is eeeeassssy money".  a pirate warlord wants several dragons (and a few other creatures) from skymoot.  plus some wyrms (wyrms don't exist "that's what i told him.  we just need to stop by silver on the way back and check".  easy.  simple.
 		1. if you did not make a lot of money from the first mission, you can notice and point out that Iain is now missing a pinkie finger.  he laughs it off (implies he had borrowed money from a space yakuza)
 	B. you travel with Iain to skymoot to pick the dragons, as well as a rare lizard up.  then proceed to Silver to pick up some rare sand wyrms.
 		1. you recall that the number of times dragons have been successfully transported offworld can be counted on one hand that's already had a finger or two bitten off.
@@ -48,7 +48,7 @@ II. transport exotic animals to pirate warlord who wants several dragons (and a 
 	E. you take Iain back to BB where he'll "figure out" what to do with the animals (in the future Iain (even when he goes on the run) will have a rare lizard/reptile).  he asks if you want to keep one.  if yes, set "has:lizardFriend".
 
 
-III. Hai outfits in BB (req: hai known, pre-hai reveal, possibly have any hai outfit installed on ship or heck post hai reveal also)
+III. Aid to Unfettered Humans: Hai outfits in BB (req: hai known, pre-hai reveal, possibly have any hai outfit installed on ship or heck post hai reveal also)
 	A. iain calls them "them little squirrel guys up north"
 	B. Return with hai missle launcher, rack, missiles
 	C. Larger shipment (still not paid, promised for "later")
@@ -57,7 +57,7 @@ III. Hai outfits in BB (req: hai known, pre-hai reveal, possibly have any hai ou
 	F. Escort final time
 	G. Done: small payment --> wait a month or so later: Continuous income
 
-IV. 
+IV. Indiscretionary Spending
 	1. iain say "i'm a salesman, not really a fixer type, but an excellent opportunity has presented itself"
 	2. a
 	3. d
