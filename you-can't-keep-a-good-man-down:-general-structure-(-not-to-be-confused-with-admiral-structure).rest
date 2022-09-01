@@ -31,13 +31,16 @@ I. supposedly selling pirated proprietary software keys that in reality just con
 
 II. transport exotic animals to pirate warlord who wants several dragons (and a few other creatures) from skymoot
 	A.  iain contacts you about a deal.  you ask if it's going to be shambolic like last time.  he responds "don't worry my friend, this is eeeeassssy money"
-	B. you travel with Iain to skymoot to pick them up
-	C. on the way back, hell breaks out and you must make an emergency landing 
+	B. you travel with Iain to skymoot to pick the dragons, as well as a rare lizard up.  then proceed to Silver to pick up some rare sand wyrms.
+		1. you recall that the number of times dragons have been successfully transported offworld can be counted on one hand that's already had a finger or two bitten off.
+	C. by the time you reach Silver, hell has broken out and your landing is haphazard
 		1. your ship is being piloted like you don't have enough crew
 		2. the dragons have gotten loose and are fighting your crew members
+			a. shitshow
 		3. the dragons escape when you are in the atmosphere near the spaceport
 	D. Iain talks the spaceport authorities down from giving you a huge fine and jailtime.  Instead you have to pay a "mere" 100,000 credits.  you also have to pay about 14,000 credits to replace broken furniture, pay for medical treatment for your crew, and a lot of air freshener to cover up the pervading smell of smoke.
-	E. you take Iain back to BB where he'll "figure out" what to do with the animals (in the future Iain (even when he goes on the run) will have a rare lizard/reptile)
+		1. event that changes Silver's description to reflect that due to an animal trafficking incident there is now a small dragon population.  all attempts to collect them have been unsuccessful.
+	E. you take Iain back to BB where he'll "figure out" what to do with the animals (in the future Iain (even when he goes on the run) will have a rare lizard/reptile).  he asks if you want to keep on.  if yes, set "has:lizardFriend".
 
 
 III. Hai outfits in BB (req: hai known, pre-hai reveal, possibly have any hai outfit installed on ship or heck post hai reveal also)
