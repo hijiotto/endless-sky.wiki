@@ -26,9 +26,11 @@ I. supposedly selling pirated proprietary software keys that in reality just con
 	C. <first> can suggest hiring a few pirate ships to chase you / strafe meetup site to justify a quick handoff (remote world) where they don't check _that_ much of the shipment (maybe only 10 or so keys before they decide the situation is untenable and just pay you)
 		1. the sale fails and you get no money if you don't hire the pirates
 			Iain Asir is clearly considering it, undoubtedly concerned by the shrinking profit margin that hiring a pirate fleet would represent after already having been wrung dry by the coding collective.
-	D. one jump away it seems they've figured out the con—outrun syndicate ships back to BB
+	D. when you jump into the system, before landing, you have to have a bit of a mock battle with the hired pirates (an invisible timer ship that dies after 1 minute or so before you can land "under duress" and proceed to the deal)
+		1. you land, being "chased" by several pirate interceptors.  as you do, several of the syndicate escorts take off to buy time.  (later) you see one of the syndicate's Quicksilver escorts, smoke streaming out of it, set for a crash course with the ground.  the pirates may have been play-fighting with you, but this is the real deal.
+	E. one jump away it seems they've figured out the con—outrun syndicate ships back to BB
 		a. dialog "What do you take me for, that you treat somebody like me with such contempt?!? Return the money or be blown out of the sky!"
-	E. Actually pretty lucrative.  if you suggested the pirate fleet Iain pays you extra "never let it be said i shafted anybody."  well, you think, except for the odd Syndicate company.
+	F. Actually pretty lucrative.  if you suggested the pirate fleet Iain pays you extra "never let it be said i shafted anybody."  well, you think, except for the odd Syndicate company.
 
 II. transport exotic animals to pirate warlord who wants several dragons (and a few other creatures) from skymoot
 	A.  iain contacts you about a deal.  you ask if it's going to be shambolic like last time.  he responds "don't worry my friend, this is eeeeassssy money"
@@ -55,11 +57,12 @@ III. Hai outfits in BB (req: hai known, pre-hai reveal, possibly have any hai ou
 	F. Escort final time
 	G. Done: small payment --> wait a month or so later: Continuous income
 
-
-
-
-
-IV. hmm
+IV. 
+	1. iain say "i'm a salesman, not really a fixer type, but an excellent opportunity has presented itself"
+	2. a
+	3. d
+	3. d
+	3. d
 
 
 
