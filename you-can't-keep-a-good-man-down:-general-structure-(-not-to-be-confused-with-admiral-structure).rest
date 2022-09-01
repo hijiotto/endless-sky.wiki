@@ -61,8 +61,8 @@ IV.
 	1. iain say "i'm a salesman, not really a fixer type, but an excellent opportunity has presented itself"
 	2. a
 	3. d
-	3. d
-	3. d
+	4. d
+	5. d
 
 
 
